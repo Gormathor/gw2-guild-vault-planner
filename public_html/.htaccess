@@ -1,20 +1,26 @@
 # Guild Vault Planner v0.6.0 — only in the dedicated GW2 document root.
 # Requires mod_headers, mod_mime and AllowOverride All (only for this document root).
+
 Options -Indexes -ExecCGI
 DirectoryIndex index.html
+
 AddType application/javascript .js
 AddType application/json .json
+
 <IfModule mod_expires.c>
     ExpiresActive Off
 </IfModule>
+
 Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://api.guildwars2.com; object-src 'none'; font-src 'self'; worker-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
 Header always set X-Content-Type-Options "nosniff"
 Header always set X-Frame-Options "DENY"
 Header always set Referrer-Policy "no-referrer"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
 Header always set Strict-Transport-Security "max-age=86400" "expr=%{HTTPS} == 'on'"
+
 # Revalidate the entry point; do not cache error responses for a year.
 Header set Cache-Control "no-cache"
+
 <FilesMatch "(?i)\.(?:bak|zip|log|sql|php|phtml|phar|env|ini|sh|mjs)$">
     Require all denied
 </FilesMatch>
@@ -25,3 +31,6 @@ RewriteEngine On
 RewriteCond %{HTTPS} !=on
 RewriteCond %{REQUEST_URI} !^/\.well-known/acme-challenge/
 RewriteRule ^ https://gw2.japanesewares.com%{REQUEST_URI} [R=301,L]
+
+# Legacy favicon requests
+RedirectMatch 302 ^/favicon\.ico$ /favicon.svg
