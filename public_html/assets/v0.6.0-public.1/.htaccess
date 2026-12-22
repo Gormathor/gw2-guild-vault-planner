@@ -1,0 +1,2 @@
+# Never overwrite a published version directory. Use a new version on every update.
+Header set Cache-Control "public, max-age=31536000, immutable"

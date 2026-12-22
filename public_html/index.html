@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self' https://api.guildwars2.com; object-src 'none'; font-src 'self'; worker-src 'none'; media-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="description" content="A single-guild roadmap from 50 to 250 Guild Wars 2 guild bank slots.">
+  <title>Guild Vault Planner — Unofficial GW2 community site</title>
+  <link rel="stylesheet" href="assets/v0.6.0-public.1/style.css">
+  <script type="module" src="assets/v0.6.0-public.1/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#dashboard" aria-label="Guild Vault Planner dashboard">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span><strong>Guild Vault</strong><small>UNOFFICIAL FAN SITE</small></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#dashboard" data-nav="dashboard">Overview</a>
+        <a href="#roadmap" data-nav="roadmap">Upgrade path</a>
+        <a href="#materials" data-nav="materials">Materials</a>
+        <a href="#account" data-nav="account">GW2 account</a>
+      </nav>
+      <button class="save-status" id="settings-button" type="button" aria-label="Local progress and backup settings"><span class="status-dot"></span><span id="save-label">Local progress</span><span aria-hidden="true">⌄</span></button>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1">
+    <div id="storage-warning" class="notice warning hidden" role="status"></div>
+    <div id="sync-banner"></div>
+    <div id="market-banner"></div>
+    <div id="view"><div class="loading"><h1>Loading your roadmap…</h1><p>Preparing upgrade data.</p></div></div>
+    <noscript><p class="notice warning">Enable JavaScript to use this planner.</p></noscript>
+  </main>
+  <footer class="footer"><div><strong>Guild Vault Planner</strong><span>Unofficial GW2 fan tool · v0.6.0</span></div><div>Route assumes an owned 50-slot stash. Item icons © ArenaNet. Not affiliated with or endorsed by ArenaNet. <a href="https://wiki.guildwars2.com/wiki/Guild_Vault" target="_blank" rel="noopener noreferrer">Guild Vault wiki ↗</a></div></footer>
+  <div class="footer"><p>© ArenaNet LLC. All rights reserved. NCSOFT, ArenaNet, Guild Wars, Guild Wars 2, GW2, Heart of Thorns, Path of Fire, End of Dragons, Secrets of the Obscure, Janthir Wilds, Visions of Eternity, and all associated logos, designs, and composite marks are trademarks or registered trademarks of NCSOFT Corporation. All other trademarks are the property of their respective owners. <a href="https://www.arena.net/en/legal/content-terms-of-use" target="_blank" rel="noopener noreferrer">Content Terms of Use</a>.</p></div>
+  <dialog id="settings" aria-labelledby="settings-title">
+    <div class="dialog-head"><h2 id="settings-title">Your saved progress</h2><button class="icon-button" data-action="close-settings" aria-label="Close settings">×</button></div>
+    <p>Progress, inventory and currencies are stored in this browser only. Download a backup before moving to another browser or your hosted website.</p>
+    <div class="settings-actions">
+      <button class="button primary" data-action="backup">Download progress backup</button>
+      <button class="button secondary" data-action="import">Restore from backup</button>
+      <input id="backup-file" class="hidden" type="file" accept="application/json,.json">
+      <button class="button danger" data-action="reset">Reset all local progress</button>
+    </div>
+    <p class="muted small">Backups contain manual progress only. The optional GW2 API key stays in this tab’s memory; it is never saved or included in backups.</p>
+  </dialog>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+</body>
+</html>

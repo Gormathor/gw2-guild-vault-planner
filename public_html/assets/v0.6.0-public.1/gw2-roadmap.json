@@ -1,0 +1,4140 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "workbook": "gw2_guild_bank_roadmap.xlsx",
+    "priceSnapshot": "2026-12-21",
+    "verification": "Workbook conversion only; game API upgrade IDs not yet resolved; prices and route not independently revalidated."
+  },
+  "assumptions": {
+    "accountCount": 1,
+    "startingBankSlots": 50,
+    "startingPrerequisiteNames": [
+      "Guild Vault: Stash"
+    ],
+    "targetBankSlots": 250
+  },
+  "steps": [
+    {
+      "step": 1,
+      "name": "Expedition to the Isle of Reflection",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [],
+      "requiredGuildLevel": 0,
+      "guildExperienceAfter": 10,
+      "favor": 150,
+      "aetherium": 0,
+      "directGold": 100,
+      "estimatedKnownGold": 100,
+      "materials": [],
+      "modeledDay": 0,
+      "modeledWeek": 1,
+      "mineRateAfter": 0,
+      "mineCapacityAfter": 500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Expedition_to_the_Isle_of_Reflection"
+    },
+    {
+      "step": 2,
+      "name": "Guild Hall Obtained",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Expedition to the Isle of Reflection"
+      ],
+      "requiredGuildLevel": 0,
+      "guildExperienceAfter": 110,
+      "favor": 0,
+      "aetherium": 0,
+      "directGold": 0,
+      "estimatedKnownGold": 0,
+      "materials": [],
+      "modeledDay": 0,
+      "modeledWeek": 1,
+      "mineRateAfter": 0,
+      "mineCapacityAfter": 500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Hall_Obtained"
+    },
+    {
+      "step": 3,
+      "name": "Tavern Restoration 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Guild Hall Obtained"
+      ],
+      "requiredGuildLevel": 1,
+      "guildExperienceAfter": 210,
+      "favor": 100,
+      "aetherium": 0,
+      "directGold": 0,
+      "estimatedKnownGold": 45.9765,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 250
+        },
+        {
+          "itemId": 19684,
+          "quantity": 250
+        },
+        {
+          "itemId": 19663,
+          "quantity": 50
+        },
+        {
+          "itemId": 72224,
+          "quantity": 10
+        },
+        {
+          "itemId": 71580,
+          "quantity": 50
+        },
+        {
+          "itemId": 19925,
+          "quantity": 20
+        },
+        {
+          "itemId": 19747,
+          "quantity": 25
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 19746,
+          "quantity": 10
+        },
+        {
+          "itemId": 19737,
+          "quantity": 10
+        }
+      ],
+      "modeledDay": 0,
+      "modeledWeek": 1,
+      "mineRateAfter": 0,
+      "mineCapacityAfter": 500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Tavern_Restoration_1"
+    },
+    {
+      "step": 4,
+      "name": "Mine Excavation 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 2,
+      "guildExperienceAfter": 310,
+      "favor": 150,
+      "aetherium": 0,
+      "directGold": 0,
+      "estimatedKnownGold": 12.495999999999999,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 200
+        },
+        {
+          "itemId": 19684,
+          "quantity": 200
+        },
+        {
+          "itemId": 67826,
+          "quantity": 50
+        },
+        {
+          "itemId": 9576,
+          "quantity": 4
+        }
+      ],
+      "modeledDay": 0,
+      "modeledWeek": 1,
+      "mineRateAfter": 60,
+      "mineCapacityAfter": 500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mine_Excavation_1"
+    },
+    {
+      "step": 5,
+      "name": "Aetherium Capacity 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Mine Excavation 1"
+      ],
+      "requiredGuildLevel": 2,
+      "guildExperienceAfter": 345,
+      "favor": 50,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 3.572,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 150
+        },
+        {
+          "itemId": 19684,
+          "quantity": 150
+        },
+        {
+          "itemId": 46730,
+          "quantity": 20
+        },
+        {
+          "itemId": 13010,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 0.34722,
+      "modeledWeek": 1,
+      "mineRateAfter": 60,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Aetherium_Capacity_1"
+    },
+    {
+      "step": 6,
+      "name": "Workshop Restoration 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Mine Excavation 1",
+        "Aetherium Capacity 1"
+      ],
+      "requiredGuildLevel": 3,
+      "guildExperienceAfter": 445,
+      "favor": 150,
+      "aetherium": 1500,
+      "directGold": 0,
+      "estimatedKnownGold": 26.253000000000004,
+      "materials": [
+        {
+          "itemId": 44941,
+          "quantity": 200
+        },
+        {
+          "itemId": 19684,
+          "quantity": 200
+        },
+        {
+          "itemId": 73034,
+          "quantity": 50
+        },
+        {
+          "itemId": 69434,
+          "quantity": 20
+        },
+        {
+          "itemId": 46747,
+          "quantity": 200
+        },
+        {
+          "itemId": 19685,
+          "quantity": 50
+        },
+        {
+          "itemId": 46739,
+          "quantity": 5
+        },
+        {
+          "itemId": 43773,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 1.38889,
+      "modeledWeek": 1,
+      "mineRateAfter": 60,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Workshop_Restoration_1"
+    },
+    {
+      "step": 7,
+      "name": "Guild Enhancement: Karma",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 1,
+      "guildExperienceAfter": 480,
+      "favor": 50,
+      "aetherium": 0,
+      "directGold": 0,
+      "estimatedKnownGold": 44.389,
+      "materials": [
+        {
+          "itemId": 38210,
+          "quantity": 40
+        },
+        {
+          "itemId": 19663,
+          "quantity": 30
+        },
+        {
+          "itemId": 19925,
+          "quantity": 20
+        },
+        {
+          "itemId": 20799,
+          "quantity": 10
+        },
+        {
+          "itemId": 71580,
+          "quantity": 20
+        },
+        {
+          "itemId": 72224,
+          "quantity": 10
+        },
+        {
+          "itemId": 24350,
+          "quantity": 50
+        },
+        {
+          "itemId": 24356,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 1.38889,
+      "modeledWeek": 1,
+      "mineRateAfter": 60,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Enhancement:_Karma"
+    },
+    {
+      "step": 8,
+      "name": "Guild Enhancement: Experience",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 1,
+      "guildExperienceAfter": 515,
+      "favor": 50,
+      "aetherium": 0,
+      "directGold": 0,
+      "estimatedKnownGold": 33.888999999999996,
+      "materials": [
+        {
+          "itemId": 12354,
+          "quantity": 100
+        },
+        {
+          "itemId": 19663,
+          "quantity": 30
+        },
+        {
+          "itemId": 43766,
+          "quantity": 10
+        },
+        {
+          "itemId": 20799,
+          "quantity": 10
+        },
+        {
+          "itemId": 71580,
+          "quantity": 10
+        },
+        {
+          "itemId": 72224,
+          "quantity": 10
+        },
+        {
+          "itemId": 24299,
+          "quantity": 50
+        },
+        {
+          "itemId": 24276,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 1.38889,
+      "modeledWeek": 1,
+      "mineRateAfter": 60,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Enhancement:_Experience"
+    },
+    {
+      "step": 9,
+      "name": "Mining Rate 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Mine Excavation 1",
+        "Aetherium Capacity 1"
+      ],
+      "requiredGuildLevel": 5,
+      "guildExperienceAfter": 550,
+      "favor": 300,
+      "aetherium": 1500,
+      "directGold": 0,
+      "estimatedKnownGold": 36.518,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 74042,
+          "quantity": 20
+        },
+        {
+          "itemId": 67826,
+          "quantity": 50
+        },
+        {
+          "itemId": 46747,
+          "quantity": 350
+        },
+        {
+          "itemId": 24277,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 7,
+      "modeledWeek": 2,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mining_Rate_1"
+    },
+    {
+      "step": 10,
+      "name": "War Room Restoration 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 4,
+      "guildExperienceAfter": 650,
+      "favor": 250,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 24.856500000000004,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 500
+        },
+        {
+          "itemId": 19684,
+          "quantity": 500
+        },
+        {
+          "itemId": 19721,
+          "quantity": 35
+        },
+        {
+          "itemId": 46732,
+          "quantity": 5
+        },
+        {
+          "itemId": 46736,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 7.28935,
+      "modeledWeek": 2,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/War_Room_Restoration_1"
+    },
+    {
+      "step": 11,
+      "name": "Mission Slot: WvW",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "War Room Restoration 1"
+      ],
+      "requiredGuildLevel": 4,
+      "guildExperienceAfter": 685,
+      "favor": 150,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 22.526000000000003,
+      "materials": [
+        {
+          "itemId": 71473,
+          "quantity": 25
+        },
+        {
+          "itemId": 19735,
+          "quantity": 300
+        },
+        {
+          "itemId": 19747,
+          "quantity": 100
+        },
+        {
+          "itemId": 19721,
+          "quantity": 25
+        },
+        {
+          "itemId": 21259,
+          "quantity": 20
+        },
+        {
+          "itemId": 24350,
+          "quantity": 50
+        },
+        {
+          "itemId": 24299,
+          "quantity": 50
+        },
+        {
+          "itemId": 74328,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 7.5787,
+      "modeledWeek": 2,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mission_Slot:_WvW"
+    },
+    {
+      "step": 12,
+      "name": "Scribing: Guild Gathering Bonus Banner",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 3,
+      "guildExperienceAfter": 720,
+      "favor": 25,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 10.809999999999999,
+      "materials": [
+        {
+          "itemId": 72579,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 12128,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 7.86806,
+      "modeledWeek": 2,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Guild_Gathering_Bonus_Banner"
+    },
+    {
+      "step": 13,
+      "name": "WvW Guild Claiming: Camps",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "War Room Restoration 1"
+      ],
+      "requiredGuildLevel": 5,
+      "guildExperienceAfter": 755,
+      "favor": 250,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 23.098999999999997,
+      "materials": [
+        {
+          "itemId": 71473,
+          "quantity": 15
+        },
+        {
+          "itemId": 19709,
+          "quantity": 250
+        },
+        {
+          "itemId": 19684,
+          "quantity": 250
+        },
+        {
+          "itemId": 13006,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 8.15741,
+      "modeledWeek": 2,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/WvW_Guild_Claiming:_Camps"
+    },
+    {
+      "step": 14,
+      "name": "Market Restoration 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 4,
+      "guildExperienceAfter": 855,
+      "favor": 250,
+      "aetherium": 1000,
+      "directGold": 0,
+      "estimatedKnownGold": 33.3495,
+      "materials": [
+        {
+          "itemId": 9566,
+          "quantity": 3
+        },
+        {
+          "itemId": 9586,
+          "quantity": 3
+        },
+        {
+          "itemId": 9576,
+          "quantity": 3
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 35
+        },
+        {
+          "itemId": 20017,
+          "quantity": 5
+        },
+        {
+          "itemId": 19737,
+          "quantity": 100
+        },
+        {
+          "itemId": 19712,
+          "quantity": 25
+        },
+        {
+          "itemId": 19685,
+          "quantity": 100
+        },
+        {
+          "itemId": 69432,
+          "quantity": 30
+        }
+      ],
+      "modeledDay": 14,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Market_Restoration_1"
+    },
+    {
+      "step": 15,
+      "name": "Mission Slot: PvE",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Market Restoration 1"
+      ],
+      "requiredGuildLevel": 4,
+      "guildExperienceAfter": 890,
+      "favor": 100,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 44.91,
+      "materials": [
+        {
+          "itemId": 19925,
+          "quantity": 50
+        },
+        {
+          "itemId": 19735,
+          "quantity": 300
+        },
+        {
+          "itemId": 19747,
+          "quantity": 100
+        },
+        {
+          "itemId": 19721,
+          "quantity": 25
+        },
+        {
+          "itemId": 19676,
+          "quantity": 30
+        },
+        {
+          "itemId": 24341,
+          "quantity": 50
+        },
+        {
+          "itemId": 24276,
+          "quantity": 50
+        },
+        {
+          "itemId": 74202,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 14,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mission_Slot:_PvE"
+    },
+    {
+      "step": 16,
+      "name": "Scribing: Sabotage Depot",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "WvW Guild Claiming: Camps"
+      ],
+      "requiredGuildLevel": 5,
+      "guildExperienceAfter": 925,
+      "favor": 150,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 14.205000000000002,
+      "materials": [
+        {
+          "itemId": 72579,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 24276,
+          "quantity": 200
+        },
+        {
+          "itemId": 44941,
+          "quantity": 75
+        }
+      ],
+      "modeledDay": 14.28935,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Sabotage_Depot"
+    },
+    {
+      "step": 17,
+      "name": "Scribing: Guild Karma Banner",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 5,
+      "guildExperienceAfter": 960,
+      "favor": 150,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 11.100000000000001,
+      "materials": [
+        {
+          "itemId": 72579,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 19684,
+          "quantity": 50
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 20
+        },
+        {
+          "itemId": 19709,
+          "quantity": 50
+        },
+        {
+          "itemId": 19925,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 14.5787,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Guild_Karma_Banner"
+    },
+    {
+      "step": 18,
+      "name": "Arena Restoration 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 4,
+      "guildExperienceAfter": 1060,
+      "favor": 250,
+      "aetherium": 750,
+      "directGold": 0,
+      "estimatedKnownGold": 39.050000000000004,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24522,
+          "quantity": 50
+        },
+        {
+          "itemId": 70820,
+          "quantity": 250
+        },
+        {
+          "itemId": 19721,
+          "quantity": 35
+        },
+        {
+          "itemId": 69392,
+          "quantity": 30
+        },
+        {
+          "itemId": 43774,
+          "quantity": 2
+        },
+        {
+          "itemId": 43775,
+          "quantity": 2
+        },
+        {
+          "itemId": 24294,
+          "quantity": 200
+        },
+        {
+          "itemId": 24341,
+          "quantity": 200
+        }
+      ],
+      "modeledDay": 15.01273,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Arena_Restoration_1"
+    },
+    {
+      "step": 19,
+      "name": "Mission Slot: PvP",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Arena Restoration 1"
+      ],
+      "requiredGuildLevel": 4,
+      "guildExperienceAfter": 1095,
+      "favor": 100,
+      "aetherium": 500,
+      "directGold": 0,
+      "estimatedKnownGold": 60.83000000000001,
+      "materials": [
+        {
+          "itemId": 70820,
+          "quantity": 250
+        },
+        {
+          "itemId": 19735,
+          "quantity": 300
+        },
+        {
+          "itemId": 19747,
+          "quantity": 100
+        },
+        {
+          "itemId": 19721,
+          "quantity": 25
+        },
+        {
+          "itemId": 36507,
+          "quantity": 15
+        },
+        {
+          "itemId": 24294,
+          "quantity": 50
+        },
+        {
+          "itemId": 24356,
+          "quantity": 50
+        },
+        {
+          "itemId": 24282,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 15.30208,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mission_Slot:_PvP"
+    },
+    {
+      "step": 20,
+      "name": "Guild Enhancement: Critical Harvesting",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 5,
+      "guildExperienceAfter": 1130,
+      "favor": 50,
+      "aetherium": 750,
+      "directGold": 0,
+      "estimatedKnownGold": 23.1085,
+      "materials": [
+        {
+          "itemId": 12134,
+          "quantity": 1000
+        },
+        {
+          "itemId": 12135,
+          "quantity": 1000
+        },
+        {
+          "itemId": 66933,
+          "quantity": 15
+        },
+        {
+          "itemId": 20799,
+          "quantity": 10
+        },
+        {
+          "itemId": 71580,
+          "quantity": 10
+        },
+        {
+          "itemId": 72224,
+          "quantity": 10
+        },
+        {
+          "itemId": 24282,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 15.73611,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Enhancement:_Critical_Harvesting"
+    },
+    {
+      "step": 21,
+      "name": "Scribing: Minor Supply Drop",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "WvW Guild Claiming: Camps"
+      ],
+      "requiredGuildLevel": 5,
+      "guildExperienceAfter": 1165,
+      "favor": 150,
+      "aetherium": 750,
+      "directGold": 0,
+      "estimatedKnownGold": 13.285,
+      "materials": [
+        {
+          "itemId": 72579,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 20
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 9285,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 16.17014,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Minor_Supply_Drop"
+    },
+    {
+      "step": 22,
+      "name": "Ore Synthesizer 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 3,
+      "guildExperienceAfter": 1200,
+      "favor": 100,
+      "aetherium": 1000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.785,
+      "materials": [
+        {
+          "itemId": 19697,
+          "quantity": 200
+        },
+        {
+          "itemId": 19699,
+          "quantity": 200
+        },
+        {
+          "itemId": 19721,
+          "quantity": 25
+        },
+        {
+          "itemId": 24534,
+          "quantity": 50
+        },
+        {
+          "itemId": 24464,
+          "quantity": 50
+        },
+        {
+          "itemId": 24466,
+          "quantity": 50
+        },
+        {
+          "itemId": 24467,
+          "quantity": 50
+        },
+        {
+          "itemId": 24465,
+          "quantity": 50
+        },
+        {
+          "itemId": 24500,
+          "quantity": 50
+        },
+        {
+          "itemId": 46734,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 16.74884,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Ore_Synthesizer_1"
+    },
+    {
+      "step": 23,
+      "name": "Scribing: Healing Mist",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "WvW Guild Claiming: Camps"
+      ],
+      "requiredGuildLevel": 7,
+      "guildExperienceAfter": 1235,
+      "favor": 150,
+      "aetherium": 1000,
+      "directGold": 0,
+      "estimatedKnownGold": 13.660000000000002,
+      "materials": [
+        {
+          "itemId": 72579,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 24320,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 17.32755,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Healing_Mist"
+    },
+    {
+      "step": 24,
+      "name": "Scribing: Guild Experience Banner",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 7,
+      "guildExperienceAfter": 1270,
+      "favor": 150,
+      "aetherium": 1000,
+      "directGold": 0,
+      "estimatedKnownGold": 11.96,
+      "materials": [
+        {
+          "itemId": 72579,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 20
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 43766,
+          "quantity": 10
+        }
+      ],
+      "modeledDay": 17.90625,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Guild_Experience_Banner"
+    },
+    {
+      "step": 25,
+      "name": "Cloth Synthesizer 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 7,
+      "guildExperienceAfter": 1305,
+      "favor": 200,
+      "aetherium": 1000,
+      "directGold": 0,
+      "estimatedKnownGold": 15.21,
+      "materials": [
+        {
+          "itemId": 19720,
+          "quantity": 250
+        },
+        {
+          "itemId": 19740,
+          "quantity": 250
+        },
+        {
+          "itemId": 19721,
+          "quantity": 50
+        },
+        {
+          "itemId": 24276,
+          "quantity": 200
+        },
+        {
+          "itemId": 46734,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 18.48495,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Cloth_Synthesizer_1"
+    },
+    {
+      "step": 26,
+      "name": "Guild Enhancement: Critical Crafting",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 9,
+      "guildExperienceAfter": 1340,
+      "favor": 100,
+      "aetherium": 1500,
+      "directGold": 0,
+      "estimatedKnownGold": 25.694000000000003,
+      "materials": [
+        {
+          "itemId": 24350,
+          "quantity": 300
+        },
+        {
+          "itemId": 43773,
+          "quantity": 100
+        },
+        {
+          "itemId": 19721,
+          "quantity": 30
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 71580,
+          "quantity": 20
+        },
+        {
+          "itemId": 72224,
+          "quantity": 10
+        },
+        {
+          "itemId": 24282,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 19.35301,
+      "modeledWeek": 3,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 1500,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Enhancement:_Critical_Crafting"
+    },
+    {
+      "step": 27,
+      "name": "Aetherium Capacity 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1"
+      ],
+      "requiredGuildLevel": 8,
+      "guildExperienceAfter": 1375,
+      "favor": 200,
+      "aetherium": 1500,
+      "directGold": 0,
+      "estimatedKnownGold": 36.48,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 400
+        },
+        {
+          "itemId": 19684,
+          "quantity": 400
+        },
+        {
+          "itemId": 46730,
+          "quantity": 30
+        },
+        {
+          "itemId": 13006,
+          "quantity": 200
+        }
+      ],
+      "modeledDay": 21,
+      "modeledWeek": 4,
+      "mineRateAfter": 72,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Aetherium_Capacity_2"
+    },
+    {
+      "step": 28,
+      "name": "Mining Rate 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Mining Rate 1",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 12,
+      "guildExperienceAfter": 1410,
+      "favor": 300,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 58.176,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 400
+        },
+        {
+          "itemId": 19684,
+          "quantity": 400
+        },
+        {
+          "itemId": 74042,
+          "quantity": 40
+        },
+        {
+          "itemId": 67826,
+          "quantity": 50
+        },
+        {
+          "itemId": 46747,
+          "quantity": 350
+        },
+        {
+          "itemId": 24277,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 22.73611,
+      "modeledWeek": 4,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mining_Rate_2"
+    },
+    {
+      "step": 29,
+      "name": "Leather Synthesizer 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 7,
+      "guildExperienceAfter": 1445,
+      "favor": 200,
+      "aetherium": 1000,
+      "directGold": 0,
+      "estimatedKnownGold": 14.835,
+      "materials": [
+        {
+          "itemId": 19738,
+          "quantity": 250
+        },
+        {
+          "itemId": 19733,
+          "quantity": 250
+        },
+        {
+          "itemId": 19721,
+          "quantity": 50
+        },
+        {
+          "itemId": 24276,
+          "quantity": 200
+        },
+        {
+          "itemId": 46734,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 23.19907,
+      "modeledWeek": 4,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Leather_Synthesizer_1"
+    },
+    {
+      "step": 30,
+      "name": "Lumber Synthesizer 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 7,
+      "guildExperienceAfter": 1480,
+      "favor": 200,
+      "aetherium": 1000,
+      "directGold": 0,
+      "estimatedKnownGold": 15.510000000000002,
+      "materials": [
+        {
+          "itemId": 19710,
+          "quantity": 250
+        },
+        {
+          "itemId": 19713,
+          "quantity": 250
+        },
+        {
+          "itemId": 19721,
+          "quantity": 50
+        },
+        {
+          "itemId": 24276,
+          "quantity": 200
+        },
+        {
+          "itemId": 46734,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 23.66204,
+      "modeledWeek": 4,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Lumber_Synthesizer_1"
+    },
+    {
+      "step": 31,
+      "name": "Scribing: Armored Dolyaks",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 1",
+        "WvW Guild Claiming: Camps"
+      ],
+      "requiredGuildLevel": 8,
+      "guildExperienceAfter": 1515,
+      "favor": 150,
+      "aetherium": 1500,
+      "directGold": 0,
+      "estimatedKnownGold": 11.410000000000002,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 24288,
+          "quantity": 250
+        }
+      ],
+      "modeledDay": 24.35648,
+      "modeledWeek": 4,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Armored_Dolyaks"
+    },
+    {
+      "step": 32,
+      "name": "Arena Restoration 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Arena Restoration 1"
+      ],
+      "requiredGuildLevel": 10,
+      "guildExperienceAfter": 1615,
+      "favor": 500,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 102.25000000000001,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 500
+        },
+        {
+          "itemId": 19709,
+          "quantity": 500
+        },
+        {
+          "itemId": 24522,
+          "quantity": 100
+        },
+        {
+          "itemId": 70820,
+          "quantity": 500
+        },
+        {
+          "itemId": 19721,
+          "quantity": 200
+        },
+        {
+          "itemId": 69392,
+          "quantity": 50
+        },
+        {
+          "itemId": 43774,
+          "quantity": 4
+        },
+        {
+          "itemId": 43775,
+          "quantity": 4
+        },
+        {
+          "itemId": 24294,
+          "quantity": 400
+        },
+        {
+          "itemId": 24341,
+          "quantity": 400
+        }
+      ],
+      "modeledDay": 25.28241,
+      "modeledWeek": 4,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Arena_Restoration_2"
+    },
+    {
+      "step": 33,
+      "name": "Brawling Obstacle: Walls",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Arena Restoration 2",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 12,
+      "guildExperienceAfter": 1650,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.459999999999999,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24288,
+          "quantity": 500
+        },
+        {
+          "itemId": 24289,
+          "quantity": 10
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 26.20833,
+      "modeledWeek": 4,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Walls"
+    },
+    {
+      "step": 34,
+      "name": "Scribing: Guild Magic Find Banner",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 11,
+      "guildExperienceAfter": 1685,
+      "favor": 150,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 8.08,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 50
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 5
+        },
+        {
+          "itemId": 19709,
+          "quantity": 50
+        },
+        {
+          "itemId": 45178,
+          "quantity": 77
+        }
+      ],
+      "modeledDay": 27.13426,
+      "modeledWeek": 4,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Guild_Magic_Find_Banner"
+    },
+    {
+      "step": 35,
+      "name": "Guild Hall Swiftness +11%",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 9,
+      "guildExperienceAfter": 1720,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 2.8108,
+      "materials": [
+        {
+          "itemId": 12509,
+          "quantity": 200
+        },
+        {
+          "itemId": 24691,
+          "quantity": 1
+        },
+        {
+          "itemId": 24720,
+          "quantity": 1
+        }
+      ],
+      "modeledDay": 28.06019,
+      "modeledWeek": 5,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Hall_Swiftness_%2B11%25"
+    },
+    {
+      "step": 36,
+      "name": "Brawling Obstacle: Weakness Turrets",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Arena Restoration 2",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 14,
+      "guildExperienceAfter": 1755,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 11.661,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24341,
+          "quantity": 500
+        },
+        {
+          "itemId": 24358,
+          "quantity": 10
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 28.98611,
+      "modeledWeek": 5,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Weakness_Turrets"
+    },
+    {
+      "step": 37,
+      "name": "Brawling Obstacle: Strike Turrets",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 16,
+      "guildExperienceAfter": 1790,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.129999999999999,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24356,
+          "quantity": 500
+        },
+        {
+          "itemId": 24357,
+          "quantity": 10
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 29.91204,
+      "modeledWeek": 5,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Strike_Turrets"
+    },
+    {
+      "step": 38,
+      "name": "Scribing: Arrow Cart",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Camps"
+      ],
+      "requiredGuildLevel": 10,
+      "guildExperienceAfter": 1825,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 7.890999999999999,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 40
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 39715,
+          "quantity": 25
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 24356,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 30.83796,
+      "modeledWeek": 5,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Arrow_Cart"
+    },
+    {
+      "step": 39,
+      "name": "Mine Excavation 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Mine Excavation 1",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 15,
+      "guildExperienceAfter": 1925,
+      "favor": 500,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 53.156000000000006,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 1000
+        },
+        {
+          "itemId": 19684,
+          "quantity": 1000
+        },
+        {
+          "itemId": 67826,
+          "quantity": 100
+        },
+        {
+          "itemId": 9576,
+          "quantity": 7
+        },
+        {
+          "itemId": 73034,
+          "quantity": 50
+        },
+        {
+          "itemId": 24315,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 32.22685,
+      "modeledWeek": 5,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 3000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mine_Excavation_2"
+    },
+    {
+      "step": 40,
+      "name": "Aetherium Capacity 3",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Mine Excavation 2"
+      ],
+      "requiredGuildLevel": 15,
+      "guildExperienceAfter": 1960,
+      "favor": 500,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 57.74,
+      "materials": [
+        {
+          "itemId": 19709,
+          "quantity": 450
+        },
+        {
+          "itemId": 19684,
+          "quantity": 450
+        },
+        {
+          "itemId": 46730,
+          "quantity": 35
+        },
+        {
+          "itemId": 13007,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 33.61574,
+      "modeledWeek": 5,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Aetherium_Capacity_3"
+    },
+    {
+      "step": 41,
+      "name": "Guild Portal",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Guild Hall Obtained"
+      ],
+      "requiredGuildLevel": 10,
+      "guildExperienceAfter": 2060,
+      "favor": 500,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 13.280000000000001,
+      "materials": [
+        {
+          "itemId": 19721,
+          "quantity": 50
+        },
+        {
+          "itemId": 44642,
+          "quantity": 10
+        },
+        {
+          "itemId": 24276,
+          "quantity": 100
+        },
+        {
+          "itemId": 19685,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 35.00463,
+      "modeledWeek": 6,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Portal_(upgrade)"
+    },
+    {
+      "step": 42,
+      "name": "Brawling Obstacle: Vortex Traps",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 20,
+      "guildExperienceAfter": 2095,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 11.7505,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 19721,
+          "quantity": 30
+        },
+        {
+          "itemId": 24277,
+          "quantity": 5
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 35.93056,
+      "modeledWeek": 6,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Vortex_Traps"
+    },
+    {
+      "step": 43,
+      "name": "Scribing: Guild Road Marker",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 15,
+      "guildExperienceAfter": 2130,
+      "favor": 100,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 9.690000000000001,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 50
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 50
+        },
+        {
+          "itemId": 12509,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 37.31944,
+      "modeledWeek": 6,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Guild_Road_Marker"
+    },
+    {
+      "step": 44,
+      "name": "WvW Guild Claiming: Towers",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Camps"
+      ],
+      "requiredGuildLevel": 10,
+      "guildExperienceAfter": 2165,
+      "favor": 300,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 49.632,
+      "materials": [
+        {
+          "itemId": 71473,
+          "quantity": 20
+        },
+        {
+          "itemId": 19709,
+          "quantity": 250
+        },
+        {
+          "itemId": 19684,
+          "quantity": 250
+        },
+        {
+          "itemId": 13007,
+          "quantity": 80
+        }
+      ],
+      "modeledDay": 38.70833,
+      "modeledWeek": 6,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/WvW_Guild_Claiming:_Towers"
+    },
+    {
+      "step": 45,
+      "name": "Scribing: Catapult",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 19,
+      "guildExperienceAfter": 2200,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.185000000000002,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 30
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 42004,
+          "quantity": 25
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 24341,
+          "quantity": 200
+        },
+        {
+          "itemId": 24358,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 39.63426,
+      "modeledWeek": 6,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Catapult"
+    },
+    {
+      "step": 46,
+      "name": "Brawling Obstacle: Fear Turrets",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 22,
+      "guildExperienceAfter": 2235,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.360000000000001,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24299,
+          "quantity": 500
+        },
+        {
+          "itemId": 24300,
+          "quantity": 10
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 40.56019,
+      "modeledWeek": 6,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Fear_Turrets"
+    },
+    {
+      "step": 47,
+      "name": "Scribing: Ballista",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 13,
+      "guildExperienceAfter": 2270,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 7.852,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 30
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 42003,
+          "quantity": 25
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 24350,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 41.48611,
+      "modeledWeek": 6,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Ballista"
+    },
+    {
+      "step": 48,
+      "name": "Scribing: Invincible Dolyak",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 11,
+      "guildExperienceAfter": 2305,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 15.742,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 30
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 24310,
+          "quantity": 10
+        },
+        {
+          "itemId": 24276,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 42.41204,
+      "modeledWeek": 7,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Invincible_Dolyak"
+    },
+    {
+      "step": 49,
+      "name": "Scribing: Speedy Dolyaks",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 15,
+      "guildExperienceAfter": 2340,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 12.205000000000002,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 12509,
+          "quantity": 100
+        },
+        {
+          "itemId": 24276,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 43.33796,
+      "modeledWeek": 7,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Speedy_Dolyaks"
+    },
+    {
+      "step": 50,
+      "name": "Scribing: Iron Guards",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 16,
+      "guildExperienceAfter": 2375,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 12.525000000000002,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 19683,
+          "quantity": 100
+        },
+        {
+          "itemId": 24276,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 44.26389,
+      "modeledWeek": 7,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Iron_Guards"
+    },
+    {
+      "step": 51,
+      "name": "Scribing: Guild Gold from Kills Banner",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Tavern Restoration 1"
+      ],
+      "requiredGuildLevel": 17,
+      "guildExperienceAfter": 2410,
+      "favor": 150,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 11.170000000000002,
+      "materials": [
+        {
+          "itemId": 70714,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 50
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 15
+        },
+        {
+          "itemId": 19709,
+          "quantity": 50
+        },
+        {
+          "itemId": 19682,
+          "quantity": 50
+        }
+      ],
+      "modeledDay": 45.65278,
+      "modeledWeek": 7,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Guild_Gold_from_Kills_Banner"
+    },
+    {
+      "step": 52,
+      "name": "Brawling Obstacle: Knockback Turrets",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 24,
+      "guildExperienceAfter": 2445,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 17.4395,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 44941,
+          "quantity": 200
+        },
+        {
+          "itemId": 24340,
+          "quantity": 15
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 46.5787,
+      "modeledWeek": 7,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Knockback_Turrets"
+    },
+    {
+      "step": 53,
+      "name": "Plant Synthesizers 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Workshop Restoration 1"
+      ],
+      "requiredGuildLevel": 19,
+      "guildExperienceAfter": 2480,
+      "favor": 150,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 17.125,
+      "materials": [
+        {
+          "itemId": 12134,
+          "quantity": 1000
+        },
+        {
+          "itemId": 19721,
+          "quantity": 35
+        },
+        {
+          "itemId": 24276,
+          "quantity": 200
+        },
+        {
+          "itemId": 46734,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 47.96759,
+      "modeledWeek": 7,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 50,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Plant_Synthesizers_1"
+    },
+    {
+      "step": 54,
+      "name": "Guild Treasure Trove",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Guild Vault: Stash",
+        "Aetherium Capacity 2",
+        "Market Restoration 1"
+      ],
+      "requiredGuildLevel": 20,
+      "guildExperienceAfter": 2515,
+      "favor": 1500,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 0,
+      "materials": [],
+      "modeledDay": 49.35648,
+      "modeledWeek": 8,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Treasure_Trove"
+    },
+    {
+      "step": 55,
+      "name": "Arena Ring-Out Barrier",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 23,
+      "guildExperienceAfter": 2550,
+      "favor": 200,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 13.215,
+      "materials": [
+        {
+          "itemId": 24294,
+          "quantity": 200
+        },
+        {
+          "itemId": 19721,
+          "quantity": 45
+        },
+        {
+          "itemId": 19684,
+          "quantity": 200
+        },
+        {
+          "itemId": 19925,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 50.74537,
+      "modeledWeek": 8,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Arena_Ring-Out_Barrier"
+    },
+    {
+      "step": 56,
+      "name": "Guild Miniature Merchant 1",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Market Restoration 1"
+      ],
+      "requiredGuildLevel": 18,
+      "guildExperienceAfter": 2585,
+      "favor": 300,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 3.8019999999999996,
+      "materials": [
+        {
+          "itemId": 19685,
+          "quantity": 80
+        },
+        {
+          "itemId": 19712,
+          "quantity": 80
+        },
+        {
+          "itemId": 44941,
+          "quantity": 50
+        },
+        {
+          "itemId": 69434,
+          "quantity": 10
+        }
+      ],
+      "modeledDay": 52.13426,
+      "modeledWeek": 8,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Miniature_Merchant_1"
+    },
+    {
+      "step": 57,
+      "name": "Scribing: Turtle Banner",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 18,
+      "guildExperienceAfter": 2620,
+      "favor": 300,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.828,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 30
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 24288,
+          "quantity": 100
+        },
+        {
+          "itemId": 24276,
+          "quantity": 100
+        },
+        {
+          "itemId": 24277,
+          "quantity": 10
+        }
+      ],
+      "modeledDay": 53.52315,
+      "modeledWeek": 8,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Turtle_Banner"
+    },
+    {
+      "step": 58,
+      "name": "Brawling Obstacle: Fan Traps",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 26,
+      "guildExperienceAfter": 2655,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 19.283,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24276,
+          "quantity": 500
+        },
+        {
+          "itemId": 24277,
+          "quantity": 30
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 54.44907,
+      "modeledWeek": 8,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Fan_Traps"
+    },
+    {
+      "step": 59,
+      "name": "Market Restoration 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 3",
+        "Market Restoration 1"
+      ],
+      "requiredGuildLevel": 22,
+      "guildExperienceAfter": 2755,
+      "favor": 500,
+      "aetherium": 5000,
+      "directGold": 0,
+      "estimatedKnownGold": 90.46900000000001,
+      "materials": [
+        {
+          "itemId": 9566,
+          "quantity": 6
+        },
+        {
+          "itemId": 9586,
+          "quantity": 6
+        },
+        {
+          "itemId": 9576,
+          "quantity": 6
+        },
+        {
+          "itemId": 20799,
+          "quantity": 40
+        },
+        {
+          "itemId": 19721,
+          "quantity": 200
+        },
+        {
+          "itemId": 20017,
+          "quantity": 10
+        },
+        {
+          "itemId": 19737,
+          "quantity": 150
+        },
+        {
+          "itemId": 19712,
+          "quantity": 50
+        },
+        {
+          "itemId": 19685,
+          "quantity": 200
+        },
+        {
+          "itemId": 69432,
+          "quantity": 60
+        }
+      ],
+      "modeledDay": 56.76389,
+      "modeledWeek": 9,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Market_Restoration_2"
+    },
+    {
+      "step": 60,
+      "name": "Guild Miniature Merchant 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Market Restoration 2",
+        "Guild Miniature Merchant 1"
+      ],
+      "requiredGuildLevel": 26,
+      "guildExperienceAfter": 2790,
+      "favor": 500,
+      "aetherium": 3000,
+      "directGold": 0,
+      "estimatedKnownGold": 5.9125,
+      "materials": [
+        {
+          "itemId": 19685,
+          "quantity": 125
+        },
+        {
+          "itemId": 19712,
+          "quantity": 125
+        },
+        {
+          "itemId": 44941,
+          "quantity": 50
+        },
+        {
+          "itemId": 69434,
+          "quantity": 10
+        }
+      ],
+      "modeledDay": 58.15278,
+      "modeledWeek": 9,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Guild_Miniature_Merchant_2"
+    },
+    {
+      "step": 61,
+      "name": "War Room Restoration 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 3",
+        "War Room Restoration 1"
+      ],
+      "requiredGuildLevel": 20,
+      "guildExperienceAfter": 2890,
+      "favor": 500,
+      "aetherium": 5000,
+      "directGold": 0,
+      "estimatedKnownGold": 83.581,
+      "materials": [
+        {
+          "itemId": 71473,
+          "quantity": 30
+        },
+        {
+          "itemId": 19709,
+          "quantity": 1000
+        },
+        {
+          "itemId": 19684,
+          "quantity": 1000
+        },
+        {
+          "itemId": 19721,
+          "quantity": 200
+        },
+        {
+          "itemId": 46732,
+          "quantity": 10
+        },
+        {
+          "itemId": 46736,
+          "quantity": 10
+        }
+      ],
+      "modeledDay": 60.46759,
+      "modeledWeek": 9,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/War_Room_Restoration_2"
+    },
+    {
+      "step": 62,
+      "name": "Scribing: Assault Roller",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "War Room Restoration 2",
+        "Aetherium Capacity 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 20,
+      "guildExperienceAfter": 2925,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 11.468,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 30
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 12509,
+          "quantity": 100
+        },
+        {
+          "itemId": 24276,
+          "quantity": 100
+        },
+        {
+          "itemId": 24277,
+          "quantity": 10
+        }
+      ],
+      "modeledDay": 61.39352,
+      "modeledWeek": 9,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Assault_Roller"
+    },
+    {
+      "step": 63,
+      "name": "Brawling Obstacle: Chill Turrets",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 29,
+      "guildExperienceAfter": 2960,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 9.905000000000001,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24299,
+          "quantity": 500
+        },
+        {
+          "itemId": 24320,
+          "quantity": 10
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 62.31944,
+      "modeledWeek": 9,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Chill_Turrets"
+    },
+    {
+      "step": 64,
+      "name": "WvW Guild Claiming: Keeps",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 3",
+        "War Room Restoration 2",
+        "WvW Guild Claiming: Towers"
+      ],
+      "requiredGuildLevel": 22,
+      "guildExperienceAfter": 2995,
+      "favor": 300,
+      "aetherium": 5000,
+      "directGold": 0,
+      "estimatedKnownGold": 26.131999999999998,
+      "materials": [
+        {
+          "itemId": 71473,
+          "quantity": 20
+        },
+        {
+          "itemId": 19709,
+          "quantity": 250
+        },
+        {
+          "itemId": 19684,
+          "quantity": 250
+        },
+        {
+          "itemId": 13007,
+          "quantity": 33
+        }
+      ],
+      "modeledDay": 64.63426,
+      "modeledWeek": 10,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/WvW_Guild_Claiming:_Keeps"
+    },
+    {
+      "step": 65,
+      "name": "Scribing: Hardened Gates",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "WvW Guild Claiming: Keeps",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 12,
+      "guildExperienceAfter": 3030,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 12.42,
+      "materials": [
+        {
+          "itemId": 70714,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 10
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 24288,
+          "quantity": 250
+        }
+      ],
+      "modeledDay": 65.56019,
+      "modeledWeek": 10,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Hardened_Gates"
+    },
+    {
+      "step": 66,
+      "name": "Brawling Obstacle: Poison Turrets",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 2",
+        "Brawling Obstacle: Walls"
+      ],
+      "requiredGuildLevel": 30,
+      "guildExperienceAfter": 3065,
+      "favor": 200,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.718,
+      "materials": [
+        {
+          "itemId": 19684,
+          "quantity": 300
+        },
+        {
+          "itemId": 19709,
+          "quantity": 300
+        },
+        {
+          "itemId": 24282,
+          "quantity": 500
+        },
+        {
+          "itemId": 24283,
+          "quantity": 10
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        }
+      ],
+      "modeledDay": 66.48611,
+      "modeledWeek": 10,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Brawling_Obstacle:_Poison_Turrets"
+    },
+    {
+      "step": 67,
+      "name": "Scribing: Flame Ram",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "WvW Guild Claiming: Keeps",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 26,
+      "guildExperienceAfter": 3100,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 10.657,
+      "materials": [
+        {
+          "itemId": 70714,
+          "quantity": 50
+        },
+        {
+          "itemId": 19735,
+          "quantity": 100
+        },
+        {
+          "itemId": 74677,
+          "quantity": 25
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 24315,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 67.41204,
+      "modeledWeek": 10,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Flame_Ram"
+    },
+    {
+      "step": 68,
+      "name": "Scribing: Hardened Siege",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "WvW Guild Claiming: Keeps",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 22,
+      "guildExperienceAfter": 3135,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 13.085000000000003,
+      "materials": [
+        {
+          "itemId": 74852,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 44941,
+          "quantity": 75
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 15
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 24276,
+          "quantity": 100
+        }
+      ],
+      "modeledDay": 68.33796,
+      "modeledWeek": 10,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Hardened_Siege"
+    },
+    {
+      "step": 69,
+      "name": "Scribing: Packed Dolyaks",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "WvW Guild Claiming: Keeps",
+        "Aetherium Capacity 2"
+      ],
+      "requiredGuildLevel": 24,
+      "guildExperienceAfter": 3170,
+      "favor": 300,
+      "aetherium": 2000,
+      "directGold": 0,
+      "estimatedKnownGold": 11.9375,
+      "materials": [
+        {
+          "itemId": 70714,
+          "quantity": 50
+        },
+        {
+          "itemId": 19684,
+          "quantity": 100
+        },
+        {
+          "itemId": 19735,
+          "quantity": 200
+        },
+        {
+          "itemId": 20799,
+          "quantity": 20
+        },
+        {
+          "itemId": 19721,
+          "quantity": 5
+        },
+        {
+          "itemId": 19709,
+          "quantity": 100
+        },
+        {
+          "itemId": 9285,
+          "quantity": 75
+        }
+      ],
+      "modeledDay": 69.26389,
+      "modeledWeek": 10,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Scribing:_Packed_Dolyaks"
+    },
+    {
+      "step": 70,
+      "name": "Cloth Synthesizer 2",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Aetherium Capacity 3",
+        "Cloth Synthesizer 1"
+      ],
+      "requiredGuildLevel": 17,
+      "guildExperienceAfter": 3205,
+      "favor": 300,
+      "aetherium": 5000,
+      "directGold": 0,
+      "estimatedKnownGold": 5.380000000000001,
+      "materials": [
+        {
+          "itemId": 19742,
+          "quantity": 250
+        },
+        {
+          "itemId": 19721,
+          "quantity": 5
+        },
+        {
+          "itemId": 24276,
+          "quantity": 200
+        },
+        {
+          "itemId": 46734,
+          "quantity": 5
+        }
+      ],
+      "modeledDay": 71.5787,
+      "modeledWeek": 11,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 150,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Cloth_Synthesizer_2"
+    },
+    {
+      "step": 71,
+      "name": "Deep Cave",
+      "apiUpgradeId": null,
+      "prerequisiteNames": [
+        "Guild Treasure Trove",
+        "Aetherium Capacity 2",
+        "Market Restoration 2"
+      ],
+      "requiredGuildLevel": 32,
+      "guildExperienceAfter": 3240,
+      "favor": 2000,
+      "aetherium": 3000,
+      "directGold": 100,
+      "estimatedKnownGold": 100,
+      "materials": [],
+      "modeledDay": 72.96759,
+      "modeledWeek": 11,
+      "mineRateAfter": 90,
+      "mineCapacityAfter": 5000,
+      "bankSlotsAfter": 250,
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Deep_Cave"
+    }
+  ],
+  "items": {
+    "19925": {
+      "id": 19925,
+      "name": "Obsidian Shard",
+      "estimatedUnitGold": null,
+      "acquisition": "Check stock and karma vendors",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Obsidian_Shard",
+      "iconUrl": "https://render.guildwars2.com/file/AE16FCC326D80A3906B17B6A75E8A91980BE4670/434362.png"
+    },
+    "67826": {
+      "id": 67826,
+      "name": "Silverwastes Shovel",
+      "estimatedUnitGold": null,
+      "acquisition": "Silverwastes events and rewards; save for the mine",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Silverwastes_Shovel",
+      "iconUrl": "https://render.guildwars2.com/file/0C0D0D803F9F6F7402449EB70CE6410909F33453/526107.png"
+    },
+    "46730": {
+      "id": 46730,
+      "name": "Bloodstone Brick",
+      "estimatedUnitGold": null,
+      "acquisition": "Craft: 100 Bloodstone Dust, 2 Obsidian Shards, 10 reagents",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bloodstone_Brick",
+      "iconUrl": "https://render.guildwars2.com/file/9C03D6909B0A36EED87538C8D1FFFC27390FDF4E/631479.png"
+    },
+    "69434": {
+      "id": 69434,
+      "name": "Bottle of Airship Oil",
+      "estimatedUnitGold": null,
+      "acquisition": "Verdant Brink events and chests",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bottle_of_Airship_Oil",
+      "iconUrl": "https://render.guildwars2.com/file/0ECB0DB23BF2E0F0FE2103044D5AB06748772CB8/1204962.png"
+    },
+    "20799": {
+      "id": 20799,
+      "name": "Mystic Crystal",
+      "estimatedUnitGold": null,
+      "acquisition": "Miyani: 5 for 3 Spirit Shards",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mystic_Crystal",
+      "iconUrl": "https://render.guildwars2.com/file/045C05C2F83A59FC4B6F15073465C5D3040E4DF5/65674.png"
+    },
+    "43766": {
+      "id": 43766,
+      "name": "Tome of Knowledge",
+      "estimatedUnitGold": null,
+      "acquisition": "Check account stock / reward tracks",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Tome_of_Knowledge",
+      "iconUrl": "https://render.guildwars2.com/file/1932B731E2F70F2F1E3D453A4B7C26B24CF647C0/603246.png"
+    },
+    "46732": {
+      "id": 46732,
+      "name": "Dragonite Ingot",
+      "estimatedUnitGold": null,
+      "acquisition": "Craft: 100 Dragonite Ore, 2 Obsidian Shards, 10 reagents",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Dragonite_Ingot",
+      "iconUrl": "https://render.guildwars2.com/file/DD0CE05EB7F841A99D58A106EE0CDFBF6A96F9FB/631481.png"
+    },
+    "69432": {
+      "id": 69432,
+      "name": "Pile of Auric Dust",
+      "estimatedUnitGold": null,
+      "acquisition": "Auric Basin events and chests",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Pile_of_Auric_Dust",
+      "iconUrl": "https://render.guildwars2.com/file/FDC53CC11B9AB85DB076EDB07AF3D274BF47BC3D/1204963.png"
+    },
+    "20017": {
+      "id": 20017,
+      "name": "Trading Post Express",
+      "estimatedUnitGold": null,
+      "acquisition": "Check account stock; Market 1 needs 5, Market 2 needs 10",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Trading_Post_Express",
+      "iconUrl": "https://render.guildwars2.com/file/550278CE4303EB99084810B33F6A9ECA1FEBE693/220569.png"
+    },
+    "43774": {
+      "id": 43774,
+      "name": "Celestial Intricate Gossamer Insignia",
+      "estimatedUnitGold": null,
+      "acquisition": "Craft with Charged Quartz; time-gated",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Celestial_Intricate_Gossamer_Insignia",
+      "iconUrl": "https://render.guildwars2.com/file/BFD0077336F91771530D59F46B7AEC1EFBF12BFA/434360.png"
+    },
+    "43775": {
+      "id": 43775,
+      "name": "Celestial Orichalcum Imbued Inscription",
+      "estimatedUnitGold": null,
+      "acquisition": "Craft with Charged Quartz; time-gated",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Celestial_Orichalcum_Imbued_Inscription",
+      "iconUrl": "https://render.guildwars2.com/file/9C1FA22BC16F3C7636CE324901ECD46E9700E9AC/340499.png"
+    },
+    "69392": {
+      "id": 69392,
+      "name": "Ley Line Spark",
+      "estimatedUnitGold": null,
+      "acquisition": "Tangled Depths events and chests",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Ley_Line_Spark",
+      "iconUrl": "https://render.guildwars2.com/file/C4676E0C0FAEB44FB538EFEA4E36F39B012E1A06/1204970.png"
+    },
+    "46734": {
+      "id": 46734,
+      "name": "Empyreal Star",
+      "estimatedUnitGold": null,
+      "acquisition": "Craft: 100 Empyreal Fragments, 2 Obsidian Shards, 10 reagents",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Empyreal_Star",
+      "iconUrl": "https://render.guildwars2.com/file/1AF8B122915F042AF6749C0AE4583FA963DADF56/631483.png"
+    },
+    "45178": {
+      "id": 45178,
+      "name": "Exotic Essence of Luck",
+      "estimatedUnitGold": null,
+      "acquisition": "Salvage or combine lower-tier luck",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Exotic_Essence_of_Luck",
+      "iconUrl": "https://render.guildwars2.com/file/DAB46301D2175B2CAAC4BACBA02F6A0A2F1DBEB8/631151.png"
+    },
+    "44642": {
+      "id": 44642,
+      "name": "Watchwork Portal Device",
+      "estimatedUnitGold": null,
+      "acquisition": "Wintersday vendor if available: 100 Snowflakes + 35k Karma each",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Watchwork_Portal_Device",
+      "iconUrl": "https://render.guildwars2.com/file/7B0E6BFAEEB8164FBF3DD33ACFAAAD9E9607753F/619596.png"
+    },
+    "19746": {
+      "id": 19746,
+      "name": "Bolt of Gossamer",
+      "estimatedUnitGold": 0.018,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bolt_of_Gossamer",
+      "iconUrl": "https://render.guildwars2.com/file/7FBA68B71DB805E416315067DD0DDEEB204CFC65/63577.png"
+    },
+    "19747": {
+      "id": 19747,
+      "name": "Bolt of Silk",
+      "estimatedUnitGold": 0.0039,
+      "acquisition": "Craft: 3× Silk Scrap",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bolt_of_Silk",
+      "iconUrl": "https://render.guildwars2.com/file/17570FF5167A03B42605BEE44AFFF0547E07C0F4/65960.png"
+    },
+    "19663": {
+      "id": 19663,
+      "name": "Bottle of Elonian Wine",
+      "estimatedUnitGold": 0.256,
+      "acquisition": "Vendor",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bottle_of_Elonian_Wine",
+      "iconUrl": "https://render.guildwars2.com/file/CC720B5A5810A84FD97AB00FA43F1679C48074DE/455843.png"
+    },
+    "19737": {
+      "id": 19737,
+      "name": "Cured Hardened Leather Square",
+      "estimatedUnitGold": 0.042,
+      "acquisition": "Craft: 3× Hardened Leather Section",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Cured_Hardened_Leather_Square",
+      "iconUrl": "https://render.guildwars2.com/file/BB34A319132236042659CE7B31DF6FA890FF6501/65954.png"
+    },
+    "19735": {
+      "id": 19735,
+      "name": "Cured Thick Leather Square",
+      "estimatedUnitGold": 0.0264,
+      "acquisition": "Craft: 4× Thick Leather Section",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Cured_Thick_Leather_Square",
+      "iconUrl": "https://render.guildwars2.com/file/12B5A77DE31564F344BFD46875C3200E9105E0A8/65952.png"
+    },
+    "19709": {
+      "id": 19709,
+      "name": "Elder Wood Plank",
+      "estimatedUnitGold": 0.0096,
+      "acquisition": "Craft: 3× Elder Wood Log",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Elder_Wood_Plank",
+      "iconUrl": "https://render.guildwars2.com/file/DB5C0A4EB6E7F730DAC3B3DE7032482792E76FA7/220462.png"
+    },
+    "72224": {
+      "id": 72224,
+      "name": "Empty Keg",
+      "estimatedUnitGold": 1.0414,
+      "acquisition": "Craft: 10× Elder Wood Plank, 10× Mithril Ingot, 3× Vial of Linseed Oil",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Empty_Keg",
+      "iconUrl": "https://render.guildwars2.com/file/93719EC76AF9B666F1195E7FB9530EFF4C152504/63122.png"
+    },
+    "71580": {
+      "id": 71580,
+      "name": "Glass Mug",
+      "estimatedUnitGold": 0.3025,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Glass_Mug",
+      "iconUrl": "https://render.guildwars2.com/file/C8B32231DEE0312A39010FDC116E1D2304690391/1301771.png"
+    },
+    "19684": {
+      "id": 19684,
+      "name": "Mithril Ingot",
+      "estimatedUnitGold": 0.0076,
+      "acquisition": "Craft: 2× Mithril Ore",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Mithril_Ingot",
+      "iconUrl": "https://render.guildwars2.com/file/7B0701F4092237431EDC72340BC89AA126EA4EF0/65913.png"
+    },
+    "9576": {
+      "id": 9576,
+      "name": "18 Slot Thick Leather Pack",
+      "estimatedUnitGold": 2.264,
+      "acquisition": "Craft: 10× Cured Thick Leather Square, 1× Greater Rune of Holding",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/18_Slot_Thick_Leather_Pack",
+      "iconUrl": "https://render.guildwars2.com/file/545E084015DC05A555170BB3D063193A346E1573/222432.png"
+    },
+    "13010": {
+      "id": 13010,
+      "name": "Minor Rune of Holding",
+      "estimatedUnitGold": 0.0496,
+      "acquisition": "Vendor",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Minor_Rune_of_Holding",
+      "iconUrl": "https://render.guildwars2.com/file/F6BEB9FE9A7008900EF4B59106A504D3DCD94121/63502.png"
+    },
+    "46739": {
+      "id": 46739,
+      "name": "Elonian Leather Square",
+      "estimatedUnitGold": 1.1386,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Elonian_Leather_Square",
+      "iconUrl": "https://render.guildwars2.com/file/057F4DB327DB7F46490876E4D9D86E7C1D613C26/631487.png"
+    },
+    "19685": {
+      "id": 19685,
+      "name": "Orichalcum Ingot",
+      "estimatedUnitGold": 0.025,
+      "acquisition": "Craft: 2× Orichalcum Ore",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Orichalcum_Ingot",
+      "iconUrl": "https://render.guildwars2.com/file/D1941454313ACCB234906840E1FB401D49091B96/220460.png"
+    },
+    "43773": {
+      "id": 43773,
+      "name": "Quartz Crystal",
+      "estimatedUnitGold": 0.0024,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Quartz_Crystal",
+      "iconUrl": "https://render.guildwars2.com/file/6D0737BD7FC3E270D67A9C0D214CCAB70A4C1B74/603252.png"
+    },
+    "46747": {
+      "id": 46747,
+      "name": "Thermocatalytic Reagent",
+      "estimatedUnitGold": 0.0149,
+      "acquisition": "Vendor",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Thermocatalytic_Reagent",
+      "iconUrl": "https://render.guildwars2.com/file/090DF0E7AFD6AD9A6C9FC31CCE510A05663D0A0E/631495.png"
+    },
+    "73034": {
+      "id": 73034,
+      "name": "Vial of Linseed Oil",
+      "estimatedUnitGold": 0.2898,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Vial_of_Linseed_Oil",
+      "iconUrl": "https://render.guildwars2.com/file/B73F53BA2F4BFA1EB8F0FA45F05C9DF542EDE952/65660.png"
+    },
+    "44941": {
+      "id": 44941,
+      "name": "Watchwork Sprocket",
+      "estimatedUnitGold": 0.001,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Watchwork_Sprocket",
+      "iconUrl": "https://render.guildwars2.com/file/F996013B7E4AB74F0D73EE38723521BEA9B8D67F/619700.png"
+    },
+    "38210": {
+      "id": 38210,
+      "name": "Bowl of Saffron-Mango Ice Cream",
+      "estimatedUnitGold": 0.489,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bowl_of_Saffron-Mango_Ice_Cream",
+      "iconUrl": "https://render.guildwars2.com/file/F4C1777F7B256FF774512B045C79D86BC948166C/526279.png"
+    },
+    "24350": {
+      "id": 24350,
+      "name": "Large Claw",
+      "estimatedUnitGold": 0.0078,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Large_Claw",
+      "iconUrl": "https://render.guildwars2.com/file/3A4D64F4CE2951F358DE0AFCEA6551050FB4B4A7/66420.png"
+    },
+    "24356": {
+      "id": 24356,
+      "name": "Large Fang",
+      "estimatedUnitGold": 0.0059,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Large_Fang",
+      "iconUrl": "https://render.guildwars2.com/file/DED4F23E44430C2BE1C0D491145A4946FC7D7C6F/223793.png"
+    },
+    "24299": {
+      "id": 24299,
+      "name": "Intricate Totem",
+      "estimatedUnitGold": 0.0058,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Intricate_Totem",
+      "iconUrl": "https://render.guildwars2.com/file/4DBC299E4B036A0DD3119A0F06BACA147C03B5C7/66954.png"
+    },
+    "12354": {
+      "id": 12354,
+      "name": "Meat Pie",
+      "estimatedUnitGold": 0.1144,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Meat_Pie",
+      "iconUrl": "https://render.guildwars2.com/file/981EA539473DDD77F718180FE0091544B87548F3/63381.png"
+    },
+    "24276": {
+      "id": 24276,
+      "name": "Pile of Incandescent Dust",
+      "estimatedUnitGold": 0.0208,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Pile_of_Incandescent_Dust",
+      "iconUrl": "https://render.guildwars2.com/file/3501C2BBADF95BE5F14E31484850E851EFCA33CB/434536.png"
+    },
+    "74042": {
+      "id": 74042,
+      "name": "Ley-Line Infused Tool",
+      "estimatedUnitGold": 0.9969,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Ley-Line_Infused_Tool",
+      "iconUrl": "https://render.guildwars2.com/file/4E6B472FC915196101BA7095EFE2D4EE0710050A/1203098.png"
+    },
+    "24277": {
+      "id": 24277,
+      "name": "Pile of Crystalline Dust",
+      "estimatedUnitGold": 0.1241,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Pile_of_Crystalline_Dust",
+      "iconUrl": "https://render.guildwars2.com/file/080D00670558CD9E580D5662030394B2206E92A6/434537.png"
+    },
+    "19721": {
+      "id": 19721,
+      "name": "Glob of Ectoplasm",
+      "estimatedUnitGold": 0.199,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Glob_of_Ectoplasm",
+      "iconUrl": "https://render.guildwars2.com/file/18CE5D78317265000CF3C23ED76AB3CEE86BA60E/65941.png"
+    },
+    "46736": {
+      "id": 46736,
+      "name": "Spiritwood Plank",
+      "estimatedUnitGold": 1.8583,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Spiritwood_Plank",
+      "iconUrl": "https://render.guildwars2.com/file/955A9F900BB8AB253C9C91C7F7DF4305A741917C/631485.png"
+    },
+    "71473": {
+      "id": 71473,
+      "name": "Badge of Tribute",
+      "estimatedUnitGold": 0.2666,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Badge_of_Tribute",
+      "iconUrl": "https://render.guildwars2.com/file/767E3830B0AFF098AFF228E5DB7831A39F467355/1203097.png"
+    },
+    "74328": {
+      "id": 74328,
+      "name": "Leaf Fossil",
+      "estimatedUnitGold": 0.002,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Leaf_Fossil",
+      "iconUrl": "https://render.guildwars2.com/file/4B71A105A7315B7D1F38B82E1EBE43ADA924ED38/1203043.png"
+    },
+    "21259": {
+      "id": 21259,
+      "name": "Siege Golem Blueprint",
+      "estimatedUnitGold": 0.0898,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Siege_Golem_Blueprint",
+      "iconUrl": "https://render.guildwars2.com/file/B00B18CAC691356363F626EDCC67B71C11AED5A5/1201509.png"
+    },
+    "12128": {
+      "id": 12128,
+      "name": "Omnomberry",
+      "estimatedUnitGold": 0.0084,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Omnomberry",
+      "iconUrl": "https://render.guildwars2.com/file/9C5457B024D9152906D808A53BFF67539BB94FA0/219396.png"
+    },
+    "72579": {
+      "id": 72579,
+      "name": "Sheet of Coarse Paper",
+      "estimatedUnitGold": 0.0098,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Sheet_of_Coarse_Paper",
+      "iconUrl": "https://render.guildwars2.com/file/3E3CB8B5ED53AA4E099BE4F40160E45A2859F173/1201914.png"
+    },
+    "13006": {
+      "id": 13006,
+      "name": "Rune of Holding",
+      "estimatedUnitGold": 0.148,
+      "acquisition": "Vendor",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Rune_of_Holding",
+      "iconUrl": "https://render.guildwars2.com/file/C7F70E23C60990209605F33E1ED3ACCEB04FBFAF/63498.png"
+    },
+    "9586": {
+      "id": 9586,
+      "name": "18 Slot Mithril Box",
+      "estimatedUnitGold": 2.076,
+      "acquisition": "Craft: 10× Mithril Ingot, 1× Greater Rune of Holding",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/18_Slot_Mithril_Box",
+      "iconUrl": "https://render.guildwars2.com/file/00A876DFF0B89D18026B9BE4C1239E0BB7BAB81E/220595.png"
+    },
+    "9566": {
+      "id": 9566,
+      "name": "18 Slot Silk Bag",
+      "estimatedUnitGold": 2.039,
+      "acquisition": "Craft: 10× Bolt of Silk, 1× Greater Rune of Holding",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/18_Slot_Silk_Bag",
+      "iconUrl": "https://render.guildwars2.com/file/F8230D6D750D7208D68010D87DEBAAB97E51DBDB/219395.png"
+    },
+    "19712": {
+      "id": 19712,
+      "name": "Ancient Wood Plank",
+      "estimatedUnitGold": 0.0219,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Ancient_Wood_Plank",
+      "iconUrl": "https://render.guildwars2.com/file/4A0C6F64BD7AD446ADCA0177C052D732582EE90A/220464.png"
+    },
+    "74202": {
+      "id": 74202,
+      "name": "Barbed Thorn",
+      "estimatedUnitGold": 0.0019,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Barbed_Thorn",
+      "iconUrl": "https://render.guildwars2.com/file/7B5BB36847642E7FC0DB9D9AEFF649CC32B926F0/1203083.png"
+    },
+    "19676": {
+      "id": 19676,
+      "name": "Icy Runestone",
+      "estimatedUnitGold": 1,
+      "acquisition": "Vendor",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Icy_Runestone",
+      "iconUrl": "https://render.guildwars2.com/file/1AB22A149E9B807AA726CC6B1D7D0435A840A300/455856.png"
+    },
+    "24341": {
+      "id": 24341,
+      "name": "Large Bone",
+      "estimatedUnitGold": 0.0079,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Large_Bone",
+      "iconUrl": "https://render.guildwars2.com/file/13F077BA5D5C6324CFCB0A2E39050F24A441190B/66987.png"
+    },
+    "24522": {
+      "id": 24522,
+      "name": "Opal Orb",
+      "estimatedUnitGold": 0.1276,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Opal_Orb",
+      "iconUrl": "https://render.guildwars2.com/file/62CE38CB99469CBADDAD6FF4A221F75B636AA55D/220957.png"
+    },
+    "70820": {
+      "id": 70820,
+      "name": "Shard of Glory",
+      "estimatedUnitGold": 0.0649,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Shard_of_Glory",
+      "iconUrl": "https://render.guildwars2.com/file/6BBA010474B8CCE22392E71EF81E5FDB662BC32F/1206834.png"
+    },
+    "24294": {
+      "id": 24294,
+      "name": "Vial of Potent Blood",
+      "estimatedUnitGold": 0.0137,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Vial_of_Potent_Blood",
+      "iconUrl": "https://render.guildwars2.com/file/99AAE49EABF9A2415940FDB83CA1CE5E6E256020/66949.png"
+    },
+    "36507": {
+      "id": 36507,
+      "name": "Custom Arena Time Token",
+      "estimatedUnitGold": 2,
+      "acquisition": "Vendor",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Custom_Arena_Time_Token",
+      "iconUrl": "https://render.guildwars2.com/file/62566FF228E11BD4FE3856A5187E36AE4E58B390/575065.png"
+    },
+    "24282": {
+      "id": 24282,
+      "name": "Potent Venom Sac",
+      "estimatedUnitGold": 0.0068,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Potent_Venom_Sac",
+      "iconUrl": "https://render.guildwars2.com/file/EA6A4C91F561EC5667947AEFE4CA436D0631CBE3/66938.png"
+    },
+    "12134": {
+      "id": 12134,
+      "name": "Carrot",
+      "estimatedUnitGold": 0.006,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Carrot",
+      "iconUrl": "https://render.guildwars2.com/file/F06472A03B49AA6C9256195FC43B49BEA26595D0/62859.png"
+    },
+    "66933": {
+      "id": 66933,
+      "name": "Foxfire Cluster",
+      "estimatedUnitGold": 0.0393,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Foxfire_Cluster",
+      "iconUrl": "https://render.guildwars2.com/file/16C3F5FEBCE2765E67BA183B34B723E234499429/849453.png"
+    },
+    "12135": {
+      "id": 12135,
+      "name": "Potato",
+      "estimatedUnitGold": 0.0024,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Potato",
+      "iconUrl": "https://render.guildwars2.com/file/24CE9454113F0609E6E9B655EF0670B40D5522EC/63245.png"
+    },
+    "9285": {
+      "id": 9285,
+      "name": "Heavy Supply Bag",
+      "estimatedUnitGold": 0.0265,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Heavy_Supply_Bag",
+      "iconUrl": "https://render.guildwars2.com/file/42AAC1FDE6FB5F753D08B203EB7843163C76BAD2/63183.png"
+    },
+    "24534": {
+      "id": 24534,
+      "name": "Amber Pebble",
+      "estimatedUnitGold": 0.0026,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Amber_Pebble",
+      "iconUrl": "https://render.guildwars2.com/file/616CA09A677C9B41FCAE746DCD245F04084955D2/220960.png"
+    },
+    "19697": {
+      "id": 19697,
+      "name": "Copper Ore",
+      "estimatedUnitGold": 0.0021,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Copper_Ore",
+      "iconUrl": "https://render.guildwars2.com/file/6E17C5A65955239640743E48B30A3425FACA5D02/65925.png"
+    },
+    "24464": {
+      "id": 24464,
+      "name": "Garnet Pebble",
+      "estimatedUnitGold": 0.0024,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Garnet_Pebble",
+      "iconUrl": "https://render.guildwars2.com/file/62432B92985A9F759F24C55675429696060F0B1D/220907.png"
+    },
+    "19699": {
+      "id": 19699,
+      "name": "Iron Ore",
+      "estimatedUnitGold": 0.007,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Iron_Ore",
+      "iconUrl": "https://render.guildwars2.com/file/C1FD07F60E0B74C497761C1C014D03E402E60C6F/65927.png"
+    },
+    "24466": {
+      "id": 24466,
+      "name": "Malachite Pebble",
+      "estimatedUnitGold": 0.0037,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Malachite_Pebble",
+      "iconUrl": "https://render.guildwars2.com/file/0545ACA4031B6A343418223C9B9D601941C29BE2/220909.png"
+    },
+    "24500": {
+      "id": 24500,
+      "name": "Pearl",
+      "estimatedUnitGold": 0.0088,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Pearl",
+      "iconUrl": "https://render.guildwars2.com/file/CD4E4A59A6E86211F71DAF5366EF4F3A6B73E0D0/66268.png"
+    },
+    "24467": {
+      "id": 24467,
+      "name": "Tiger's Eye Pebble",
+      "estimatedUnitGold": 0.0578,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Tiger's_Eye_Pebble",
+      "iconUrl": "https://render.guildwars2.com/file/163AD43C145B93F350023F6ADAD51305C93B960D/220910.png"
+    },
+    "24465": {
+      "id": 24465,
+      "name": "Turquoise Pebble",
+      "estimatedUnitGold": 0.0045,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Turquoise_Pebble",
+      "iconUrl": "https://render.guildwars2.com/file/29156EE072F52C2EE7C9B45CC91DA0F79539D1D7/220908.png"
+    },
+    "24320": {
+      "id": 24320,
+      "name": "Glacial Lodestone",
+      "estimatedUnitGold": 0.1845,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Glacial_Lodestone",
+      "iconUrl": "https://render.guildwars2.com/file/E6FE2939F9BE1E03B4CD32B8492D3EDC407C0F75/66971.png"
+    },
+    "19720": {
+      "id": 19720,
+      "name": "Bolt of Jute",
+      "estimatedUnitGold": 0.0008,
+      "acquisition": "Craft: 2× Jute Scrap",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bolt_of_Jute",
+      "iconUrl": "https://render.guildwars2.com/file/B7BA22DDCF0F4277A692D5D75271F9491AC303AD/63573.png"
+    },
+    "19740": {
+      "id": 19740,
+      "name": "Bolt of Wool",
+      "estimatedUnitGold": 0.0036,
+      "acquisition": "Craft: 2× Wool Scrap",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bolt_of_Wool",
+      "iconUrl": "https://render.guildwars2.com/file/E9BB423BDD0D54E33B020DAFFAFBE6F75A62F003/63545.png"
+    },
+    "19733": {
+      "id": 19733,
+      "name": "Cured Thin Leather Square",
+      "estimatedUnitGold": 0.002,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Cured_Thin_Leather_Square",
+      "iconUrl": "https://render.guildwars2.com/file/A7491F3EFD42E8AED665150C05B8D09D55B1325F/65950.png"
+    },
+    "19738": {
+      "id": 19738,
+      "name": "Stretched Rawhide Leather Square",
+      "estimatedUnitGold": 0.0009,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Stretched_Rawhide_Leather_Square",
+      "iconUrl": "https://render.guildwars2.com/file/6E0F2811CBEA77DF5344499E6B4C01673EE6DAC9/65955.png"
+    },
+    "19710": {
+      "id": 19710,
+      "name": "Green Wood Plank",
+      "estimatedUnitGold": 0.0014,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Green_Wood_Plank",
+      "iconUrl": "https://render.guildwars2.com/file/0DF93CAB2913940F5FD44FF66EF309632125DB28/65936.png"
+    },
+    "19713": {
+      "id": 19713,
+      "name": "Soft Wood Plank",
+      "estimatedUnitGold": 0.0042,
+      "acquisition": "Craft: 2× Soft Wood Log",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Soft_Wood_Plank",
+      "iconUrl": "https://render.guildwars2.com/file/5903B1BDD6DB016204B11ADFF1CCFE22265CF566/65937.png"
+    },
+    "24288": {
+      "id": 24288,
+      "name": "Large Scale",
+      "estimatedUnitGold": 0.0059,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Large_Scale",
+      "iconUrl": "https://render.guildwars2.com/file/F94ECFFF0FA9C321C108DA34E777B27B0AC9D5F8/66944.png"
+    },
+    "74852": {
+      "id": 74852,
+      "name": "Sheet of Rough Paper",
+      "estimatedUnitGold": 0.0189,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Sheet_of_Rough_Paper",
+      "iconUrl": "https://render.guildwars2.com/file/E60F80EC16026306F8B397CE4D0555A8DFAABDA6/1201915.png"
+    },
+    "24289": {
+      "id": 24289,
+      "name": "Armored Scale",
+      "estimatedUnitGold": 0.235,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Armored_Scale",
+      "iconUrl": "https://render.guildwars2.com/file/7061C82F4F9D0C585742F545C40A0F06BE0154DC/66527.png"
+    },
+    "12509": {
+      "id": 12509,
+      "name": "Seaweed",
+      "estimatedUnitGold": 0.0123,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Seaweed",
+      "iconUrl": "https://render.guildwars2.com/file/35C6906CCA6A0541383D5AE31E656456DC3418E5/63385.png"
+    },
+    "24720": {
+      "id": 24720,
+      "name": "Superior Rune of Speed",
+      "estimatedUnitGold": 0.2699,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Superior_Rune_of_Speed",
+      "iconUrl": "https://render.guildwars2.com/file/1ED9421DC70174CA9BBC33075047381C3659C837/220722.png"
+    },
+    "24691": {
+      "id": 24691,
+      "name": "Superior Rune of the Traveler",
+      "estimatedUnitGold": 0.0809,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Superior_Rune_of_the_Traveler",
+      "iconUrl": "https://render.guildwars2.com/file/3CCCAB48D5D5FAEA14912BC6D3DB1A79DFC4C846/221050.png"
+    },
+    "24358": {
+      "id": 24358,
+      "name": "Ancient Bone",
+      "estimatedUnitGold": 0.2551,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Ancient_Bone",
+      "iconUrl": "https://render.guildwars2.com/file/0EE45FBB1E1A004600E9BAA7097830B2DE08587D/66828.png"
+    },
+    "24357": {
+      "id": 24357,
+      "name": "Vicious Fang",
+      "estimatedUnitGold": 0.202,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Vicious_Fang",
+      "iconUrl": "https://render.guildwars2.com/file/F2050EE1A7A43EDCDCB1E971FDA608AD0566E4DA/66998.png"
+    },
+    "39715": {
+      "id": 39715,
+      "name": "Arrow Cart Blueprint",
+      "estimatedUnitGold": 0.0874,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Arrow_Cart_Blueprint",
+      "iconUrl": "https://render.guildwars2.com/file/01FB9A4995DFF3BEBB58A31605E0C07CF5724B65/561980.png"
+    },
+    "24315": {
+      "id": 24315,
+      "name": "Molten Lodestone",
+      "estimatedUnitGold": 0.2809,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Molten_Lodestone",
+      "iconUrl": "https://render.guildwars2.com/file/76910A3A41C33D0FF09EF3CBDA4B079706150FB9/66968.png"
+    },
+    "13007": {
+      "id": 13007,
+      "name": "Major Rune of Holding",
+      "estimatedUnitGold": 0.5,
+      "acquisition": "Vendor",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Major_Rune_of_Holding",
+      "iconUrl": "https://render.guildwars2.com/file/051B0A6DBD797D6D9CC1DFFA28F197DB05322D2B/63499.png"
+    },
+    "42004": {
+      "id": 42004,
+      "name": "Catapult Blueprint",
+      "estimatedUnitGold": 0.0961,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Catapult_Blueprint",
+      "iconUrl": "https://render.guildwars2.com/file/2F071FC3D4291869CC33E7CBC8DB6AF5211AF704/561979.png"
+    },
+    "24300": {
+      "id": 24300,
+      "name": "Elaborate Totem",
+      "estimatedUnitGold": 0.23,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Elaborate_Totem",
+      "iconUrl": "https://render.guildwars2.com/file/C1ABF9082901FC3CEABC3138CBCCA1DAD5D41812/66955.png"
+    },
+    "42003": {
+      "id": 42003,
+      "name": "Ballista Blueprint",
+      "estimatedUnitGold": 0.0858,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Ballista_Blueprint",
+      "iconUrl": "https://render.guildwars2.com/file/26A639067B32FD48B36C150C0A10CCC63C9F31A8/561982.png"
+    },
+    "24310": {
+      "id": 24310,
+      "name": "Onyx Lodestone",
+      "estimatedUnitGold": 0.6745,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Onyx_Lodestone",
+      "iconUrl": "https://render.guildwars2.com/file/2232AA41E3DF20EB249C0B6D10BC0D37FF6C0E3D/66963.png"
+    },
+    "19683": {
+      "id": 19683,
+      "name": "Iron Ingot",
+      "estimatedUnitGold": 0.0155,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Iron_Ingot",
+      "iconUrl": "https://render.guildwars2.com/file/69722C33064097766ABC44B20F5D4B551E599E32/65912.png"
+    },
+    "19682": {
+      "id": 19682,
+      "name": "Gold Ingot",
+      "estimatedUnitGold": 0.0018,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Gold_Ingot",
+      "iconUrl": "https://render.guildwars2.com/file/80C845F5ED06036F7E041C7214C29FA3D562A480/65911.png"
+    },
+    "70714": {
+      "id": 70714,
+      "name": "Sheet of Fine Paper",
+      "estimatedUnitGold": 0.0391,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Sheet_of_Fine_Paper",
+      "iconUrl": "https://render.guildwars2.com/file/674D5BE1181B05FB64B638FD4702DC7CCBB4060F/1201916.png"
+    },
+    "24340": {
+      "id": 24340,
+      "name": "Corrupted Lodestone",
+      "estimatedUnitGold": 0.8053,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Corrupted_Lodestone",
+      "iconUrl": "https://render.guildwars2.com/file/CCC31822DA0D7D930D067B17C958A5CB1F4A24A5/66986.png"
+    },
+    "24283": {
+      "id": 24283,
+      "name": "Powerful Venom Sac",
+      "estimatedUnitGold": 0.2158,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Powerful_Venom_Sac",
+      "iconUrl": "https://render.guildwars2.com/file/543EC37900EA2A57E77FA891193A48D66AA224AB/66939.png"
+    },
+    "74677": {
+      "id": 74677,
+      "name": "Flame Ram Blueprint",
+      "estimatedUnitGold": 0.1175,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Flame_Ram_Blueprint",
+      "iconUrl": "https://render.guildwars2.com/file/CC3A6023CBFDD7386CA12D6E08A63E55E6E34875/1201508.png"
+    },
+    "19742": {
+      "id": 19742,
+      "name": "Bolt of Cotton",
+      "estimatedUnitGold": 0.0009,
+      "acquisition": "TP sell listing",
+      "wikiUrl": "https://wiki.guildwars2.com/wiki/Bolt_of_Cotton",
+      "iconUrl": "https://render.guildwars2.com/file/2EA1366176E09ECFCA1E93441ACAEF10E7C93B7A/63542.png"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "gw2-vault-planner",
+  "version": "0.6.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "description": "Unofficial Guild Wars 2 guild storage upgrade planner",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=20"
+  }
+}
